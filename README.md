@@ -23,21 +23,18 @@ Use this project **strictly for reference** and build your own implementation.
 
 **Step 1:** Download or clone the source code  
 ```bash
-      git clone https://github.com/Faiz123760/E-Waste-Management.git
 
-
-
-
-
-
-
-
-
-        Social Media :
-
-        Linked in : [https://www.linkedin.com/in/mohd-faiz-0493bb2a7/]
-        Instagram   : [https://www.instagram.com/mr_faiz_.official]
         
                    
-😇 Thankyou For Visiting Our Page😇
+git clone https://github.com/Faiz123760/E-Waste-Management.git
+cd E-Waste-Management
+Open index.html using Live Server
+```
+## Live URL
+https://e-waste-management-hazel.vercel.app/
 
+🔗 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/mohd-faiz-0493bb2a7/
+
+Instagram: https://www.instagram.com/mr_faiz_.official
